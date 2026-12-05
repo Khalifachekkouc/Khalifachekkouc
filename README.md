@@ -1,40 +1,30 @@
-# Hi, I'm Khalifa Chekkouch 👋
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=khalifachekkouc&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=khalifachekkouc&mode=dark&v=2026-11-11" width="100%" alt="Khalifa Chekkouch's pixel studio" />
+</picture>
  
-**Full-Stack Mobile & Web Developer** · Meknès, Morocco 🇲🇦
+<sub>The window shows the weather in Morocco, Meknès right now. The monitor scrolls my latest commits.</sub>
  
-I build fast native mobile apps and real-time TypeScript systems, from the UI down to the database. I care about clean architecture, security and tested, shippable code.
+## 👋 About
  
-```ts
-const khalifa = {
-  role: "Full-Stack Mobile & Web Developer",
-  studying: "Software Development @ EPIM (2025 – 2027)",
-  experience: "Full-Stack Intern @ Genytri (2026)",
-  focus: ["React Native", "Real-time systems", "Secure backends"],
-  languages: ["Arabic (native)", "English (fluent)", "French (intermediate)"],
-  currentlyBuilding: "MyBus",
-} as const;
-```
+**Khalifa Chekkouch** · Full-Stack Mobile & Web Developer · Meknès, Morocco 🇲🇦
+ 
+I build native mobile apps (React Native / Expo) and real-time TypeScript systems (NestJS, Next.js, PostgreSQL, Socket.io). Currently working on **MyBus**, a smart transport platform for Meknès.
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khalifa-chekkouch)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chekkouch.khalifa@gmail.com)
  
 ## 🚀 Projects
  
-| Project | What it is | Stack |
-|---|---|---|
-| **ScanDaba** | Mobile app for secure contact between drivers via QR code or license plate, with real-time chat. Built at Genytri. | React Native, Expo, Socket.io, PostgreSQL, Redis, Next.js |
-| **MyBus** | Smart public-transport platform for Meknès: passenger app, driver app and a live fleet dashboard. | React Native, NestJS, PostGIS, Socket.IO, Next.js |
- 
-## 🧰 Tech Stack
- 
-| | |
+| Project | Description |
 |---|---|
-| **Frontend / Mobile** | TypeScript · JavaScript · React · Next.js · React Native · Expo · Tailwind CSS |
-| **Backend** | Node.js · NestJS · Express · Django · Laravel · ASP.NET Core |
-| **Data** | PostgreSQL · PostGIS · Prisma · MySQL · MongoDB · Redis · Supabase · Firebase |
-| **Real-time / Maps** | Socket.io · MapLibre · OSRM · MinIO |
-| **Security** | JWT · 2FA (TOTP) · RBAC · Biometrics |
-| **DevOps / Testing** | Docker · GitHub Actions · Jest · Vitest · Playwright · Git · Linux |
+| [**ScanDaba**](https://github.com/khalifachekkouc) | Secure driver-to-driver contact via QR code and license plate, with real-time chat. Built at Genytri. |
+| [**MyBus**](https://github.com/khalifachekkouc) | Real-time transport platform: passenger app, driver app and fleet dashboard. |
+| [**M3i9dat-TP**](https://github.com/khalifachekkouc/M3i9dat-TP) | Snack-shop ordering system with cashier, kitchen display and admin dashboard. |
+| [**MiniShop-TP**](https://github.com/khalifachekkouc/MiniShop-TP) | Online store demo built with ASP.NET Core MVC. |
+| [**Transfleet**](https://github.com/khalifachekkouc/Transfleet) | Web app for real-time fleet management and tracking. |
  
-## 📫 Contact
+## 🧰 Stack
  
-- 💼 [LinkedIn](https://www.linkedin.com/in/khalifa-chekkouch)
-- ✉️ chekkouch.khalifa@gmail.com
+`TypeScript` `React` `Next.js` `React Native` `Expo` `NestJS` `Node.js` `PostgreSQL` `PostGIS` `Redis` `Socket.io` `Docker` `GitHub Actions`
  
