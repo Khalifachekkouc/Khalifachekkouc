@@ -1,30 +1,67 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=khalifachekkouc&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=khalifachekkouc&mode=dark&v=2026-11-11" width="100%" alt="Khalifa Chekkouch's pixel studio" />
-</picture>
+<div align="center">
  
-<sub>The window shows the weather in Morocco, Meknès right now. The monitor scrolls my latest commits.</sub>
+<img src="assets/header.svg" alt="Khalifa Chekkouch" width="100%" />
  
-## 👋 About
+<br/>
  
-**Khalifa Chekkouch** · Full-Stack Mobile & Web Developer · Meknès, Morocco 🇲🇦
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khalifa-chekkouch)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chekkouch.khalifa@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khalifachekkouc)
  
-I build native mobile apps (React Native / Expo) and real-time TypeScript systems (NestJS, Next.js, PostgreSQL, Socket.io). Currently working on **MyBus**, a smart transport platform for Meknès.
+<br/>
  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khalifa-chekkouch)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chekkouch.khalifa@gmail.com)
+<img src="assets/terminal.svg" alt="terminal" width="100%" />
  
-## 🚀 Projects
+</div>
  
-| Project | Description |
+<br/>
+ 
+## ⚡ Featured work
+ 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚗 ScanDaba</h3>
+      <p>Secure contact between drivers via QR code or license plate, with a full real-time chat (voice, view-once photos, ephemeral messages).</p>
+      <p><b>~40 screens · 10 languages · RTL · biometrics</b></p>
+      <sub><code>React Native</code> <code>Socket.io</code> <code>PostgreSQL</code> <code>Redis</code> <code>Next.js</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚌 MyBus</h3>
+      <p>Real-time transport platform for Meknès: passenger app, driver app and a live fleet operations center.</p>
+      <p><b>140 buses @ 60 FPS · adaptive ETA · offline mode</b></p>
+      <sub><code>React Native</code> <code>NestJS</code> <code>PostGIS</code> <code>MapLibre</code> <code>Next.js</code></sub>
+    </td>
+  </tr>
+</table>
+ 
+<details>
+<summary><b>📦 More projects</b></summary>
+<br/>
+ 
+- 🥪 **[M3i9dat-TP](https://github.com/khalifachekkouc/M3i9dat-TP)**: snack-shop ordering with cashier, kitchen display and admin dashboard
+- 🛒 **[MiniShop-TP](https://github.com/khalifachekkouc/MiniShop-TP)**: online store demo, ASP.NET Core MVC
+- 🚚 **[Transfleet](https://github.com/khalifachekkouc/Transfleet)**: real-time fleet management and tracking
+ 
+</details>
+ 
+<details>
+<summary><b>🧰 Tech stack</b></summary>
+<br/>
+ 
+| | |
 |---|---|
-| [**ScanDaba**](https://github.com/khalifachekkouc) | Secure driver-to-driver contact via QR code and license plate, with real-time chat. Built at Genytri. |
-| [**MyBus**](https://github.com/khalifachekkouc) | Real-time transport platform: passenger app, driver app and fleet dashboard. |
-| [**M3i9dat-TP**](https://github.com/khalifachekkouc/M3i9dat-TP) | Snack-shop ordering system with cashier, kitchen display and admin dashboard. |
-| [**MiniShop-TP**](https://github.com/khalifachekkouc/MiniShop-TP) | Online store demo built with ASP.NET Core MVC. |
-| [**Transfleet**](https://github.com/khalifachekkouc/Transfleet) | Web app for real-time fleet management and tracking. |
+| 📱 **Mobile / Front** | React Native · Expo · React · Next.js · TypeScript · Tailwind |
+| 🛠️ **Backend** | NestJS · Node.js · Express · Django · Laravel · ASP.NET Core |
+| 🗄️ **Data** | PostgreSQL · PostGIS · Prisma · MongoDB · Redis · Firebase · Supabase |
+| 🔐 **Security** | JWT · 2FA (TOTP) · RBAC · Biometrics |
+| 🚢 **DevOps** | Docker · GitHub Actions · Jest · Playwright · Linux |
  
-## 🧰 Stack
+</details>
  
-`TypeScript` `React` `Next.js` `React Native` `Expo` `NestJS` `Node.js` `PostgreSQL` `PostGIS` `Redis` `Socket.io` `Docker` `GitHub Actions`
+<br/>
+ 
+<div align="center">
+  <sub>Currently learning at EPIM · Open to interesting projects and internships 🚀</sub>
+</div>
  
